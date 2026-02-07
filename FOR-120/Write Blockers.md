@@ -1,0 +1,1 @@
+Write blockers are hardware or software tools that allow read-only access to digital evidence.

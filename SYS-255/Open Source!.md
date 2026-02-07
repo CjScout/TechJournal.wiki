@@ -1,0 +1,19 @@
+- public collaboration on a software project
+- “Open source promotes software reliability and quality by supporting independent peer review and rapid evolution of source code. To be OSI certified, the software must be distributed under a license that guarantees the right to read, redistribute, modify, and use the software freely.”
+- Open source can also apply to the popular movement of individuals, organizations, and companies that seek to put such software into mainstream usage
+- Can be a major source of innovation
+- Community Approach
+- Good approach to developing emerging standards
+- Enterprise customers are asking for it
+- Security…, maybe and maybe not
+- Conditions:
+	- Free redistribution 
+	- [Source code](https://github.com/gcc-mirror/gcc/blob/master/gcc/c/c-lang.c)
+	- Derived works 
+	- Integrity of the author’s source code 
+	- No discrimination against persons or groups
+	- No discrimination against fields of endeavor
+	- Distribution of license 
+	- License must not be specific to a product 
+	- License must not restrict other software 
+	- License must be technology-neutral
